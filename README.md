@@ -15,7 +15,7 @@
 <!-- PROFILE_BADGES:START -->
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+author%3ASmilewithoutfalling+-user%3ASmilewithoutfalling+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-37-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull requests" /></a>
-  <a href="https://github.com/search?q=is%3Apr+author%3ASmilewithoutfalling+-user%3ASmilewithoutfalling&type=pullrequests"><img src="https://img.shields.io/badge/External_PRs-39-0366d6?style=for-the-badge&logo=github&logoColor=white" alt="External pull requests" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3ASmilewithoutfalling+-user%3ASmilewithoutfalling&type=pullrequests"><img src="https://img.shields.io/badge/External_PRs-43-0366d6?style=for-the-badge&logo=github&logoColor=white" alt="External pull requests" /></a>
   <a href="https://github.com/Smilewithoutfalling?tab=followers"><img src="https://img.shields.io/github/followers/Smilewithoutfalling?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
   <a href="https://github.com/Smilewithoutfalling"><img src="https://komarev.com/ghpvc/?username=Smilewithoutfalling&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" /></a>
 </p>
@@ -71,7 +71,7 @@
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
 ## Open Source Contributions
 
-> Automatically updated daily · 37 merged · 2 in review · 7 repositories
+> Automatically updated daily · 37 merged · 6 in review · 7 repositories
 
 ### Merged Pull Requests
 
@@ -127,7 +127,11 @@
 
 | Project | Contribution | PR |
 |---|---|---|
-| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | Fix/6090 rename document | [#6838](https://github.com/Tencent/WeKnora/pull/6838) |
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(remove): refuse an ambiguous skill name, and leave no tombstone when nothing was removed (#2467)Fix/remove skills followup | [#2473](https://github.com/Tencent/teamai-cli/pull/2473) |
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(init): seed no root for a known agent pull does not deliver to, and say so (#2443) | [#2446](https://github.com/Tencent/teamai-cli/pull/2446) |
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Title: fix(rules): remove the rules directory teamai created once its last rule leaves (#2447) | [#2448](https://github.com/Tencent/teamai-cli/pull/2448) |
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Title: fix(agents): remove an agent the team deleted from the repo on the next pull (#2449) | [#2466](https://github.com/Tencent/teamai-cli/pull/2466) |
+| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | fix(knowledge): let users rename uploaded documents | [#6838](https://github.com/Tencent/WeKnora/pull/6838) |
 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | fix(app): release only the caller's try_lock lease | [#3919](https://github.com/agentscope-ai/agentscope/pull/3919) |
 <!-- OPEN_SOURCE_CONTRIBUTIONS:END -->
 

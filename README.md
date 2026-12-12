@@ -127,10 +127,10 @@
 
 | Project | Contribution | PR |
 |---|---|---|
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(agents): remove an agent the team deleted from the repo on the next pull (#2449) | [#2466](https://github.com/Tencent/teamai-cli/pull/2466) |
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(rules): remove the rules directory teamai created once its last rule leaves (#2447) | [#2448](https://github.com/Tencent/teamai-cli/pull/2448) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(remove): refuse an ambiguous skill name, and leave no tombstone when nothing was removed (#2467)Fix/remove skills followup | [#2473](https://github.com/Tencent/teamai-cli/pull/2473) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(init): seed no root for a known agent pull does not deliver to, and say so (#2443) | [#2446](https://github.com/Tencent/teamai-cli/pull/2446) |
-| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Title: fix(rules): remove the rules directory teamai created once its last rule leaves (#2447) | [#2448](https://github.com/Tencent/teamai-cli/pull/2448) |
-| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Title: fix(agents): remove an agent the team deleted from the repo on the next pull (#2449) | [#2466](https://github.com/Tencent/teamai-cli/pull/2466) |
 | [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | fix(knowledge): let users rename uploaded documents | [#6838](https://github.com/Tencent/WeKnora/pull/6838) |
 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | fix(app): release only the caller's try_lock lease | [#3919](https://github.com/agentscope-ai/agentscope/pull/3919) |
 <!-- OPEN_SOURCE_CONTRIBUTIONS:END -->

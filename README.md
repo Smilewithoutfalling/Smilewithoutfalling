@@ -15,7 +15,7 @@
 <!-- PROFILE_BADGES:START -->
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+author%3ASmilewithoutfalling+-user%3ASmilewithoutfalling+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-37-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull requests" /></a>
-  <a href="https://github.com/search?q=is%3Apr+author%3ASmilewithoutfalling+-user%3ASmilewithoutfalling&type=pullrequests"><img src="https://img.shields.io/badge/External_PRs-45-0366d6?style=for-the-badge&logo=github&logoColor=white" alt="External pull requests" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3ASmilewithoutfalling+-user%3ASmilewithoutfalling&type=pullrequests"><img src="https://img.shields.io/badge/External_PRs-46-0366d6?style=for-the-badge&logo=github&logoColor=white" alt="External pull requests" /></a>
   <a href="https://github.com/Smilewithoutfalling?tab=followers"><img src="https://img.shields.io/github/followers/Smilewithoutfalling?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
   <a href="https://github.com/Smilewithoutfalling"><img src="https://komarev.com/ghpvc/?username=Smilewithoutfalling&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" /></a>
 </p>
@@ -71,7 +71,7 @@
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
 ## Open Source Contributions
 
-> Automatically updated daily · 37 merged · 8 in review · 7 repositories
+> Automatically updated daily · 37 merged · 9 in review · 7 repositories
 
 ### Merged Pull Requests
 
@@ -127,6 +127,7 @@
 
 | Project | Contribution | PR |
 |---|---|---|
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(agents): retire the legacy .md when push converts an edited agent to YAML (#2529) | [#2537](https://github.com/Tencent/teamai-cli/pull/2537) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(push): go back to the default branch when origin rejects a push (#2510) | [#2515](https://github.com/Tencent/teamai-cli/pull/2515) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(remove): leave the member's own agent source alone in a self-mode remove (#2517) | [#2520](https://github.com/Tencent/teamai-cli/pull/2520) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(rules): remove the rules directory teamai created once its last rule leaves (#2447) | [#2448](https://github.com/Tencent/teamai-cli/pull/2448) |

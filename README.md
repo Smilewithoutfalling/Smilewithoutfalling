@@ -14,8 +14,8 @@
 
 <!-- PROFILE_BADGES:START -->
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+author%3ASmilewithoutfalling+-user%3ASmilewithoutfalling+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-37-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull requests" /></a>
-  <a href="https://github.com/search?q=is%3Apr+author%3ASmilewithoutfalling+-user%3ASmilewithoutfalling&type=pullrequests"><img src="https://img.shields.io/badge/External_PRs-46-0366d6?style=for-the-badge&logo=github&logoColor=white" alt="External pull requests" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3ASmilewithoutfalling+-user%3ASmilewithoutfalling+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-40-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull requests" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3ASmilewithoutfalling+-user%3ASmilewithoutfalling&type=pullrequests"><img src="https://img.shields.io/badge/External_PRs-47-0366d6?style=for-the-badge&logo=github&logoColor=white" alt="External pull requests" /></a>
   <a href="https://github.com/Smilewithoutfalling?tab=followers"><img src="https://img.shields.io/github/followers/Smilewithoutfalling?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
   <a href="https://github.com/Smilewithoutfalling"><img src="https://komarev.com/ghpvc/?username=Smilewithoutfalling&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" /></a>
 </p>
@@ -71,12 +71,15 @@
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
 ## Open Source Contributions
 
-> Automatically updated daily · 37 merged · 9 in review · 7 repositories
+> Automatically updated daily · 40 merged · 7 in review · 7 repositories
 
 ### Merged Pull Requests
 
 | Project | Contribution | PR |
 |---|---|---|
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(agents): remove an agent the team deleted from the repo on the next pull (#2449) | [#2466](https://github.com/Tencent/teamai-cli/pull/2466) |
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(rules): remove the rules directory teamai created once its last rule leaves (#2447) | [#2448](https://github.com/Tencent/teamai-cli/pull/2448) |
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(init): seed no root for a known agent pull does not deliver to, and say so (#2443) | [#2446](https://github.com/Tencent/teamai-cli/pull/2446) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(skills): recognize the discovery stub earlier releases deployed (#2355) | [#2386](https://github.com/Tencent/teamai-cli/pull/2386) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(tags): refuse blank tags and resource names, trim the rest (#2058) | [#2385](https://github.com/Tencent/teamai-cli/pull/2385) |
 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | Ignored duplicate index tasks for documents that are already ready | [#3658](https://github.com/agentscope-ai/agentscope/pull/3658) |
@@ -84,15 +87,15 @@
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Made `remove` fail loudly instead of silently succeeding when nothing matched | [#1741](https://github.com/Tencent/teamai-cli/pull/1741) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Surfaced a skipped skill in `--update-quality` and matched learnings by topic | [#1739](https://github.com/Tencent/teamai-cli/pull/1739) |
 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | Documented the pandas row-index assumption behind XLSX row numbering | [#13566](https://github.com/deepset-ai/haystack/pull/13566) |
-| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Documented the non-zero exit returned for an unreadable manifest | [#1734](https://github.com/Tencent/teamai-cli/pull/1734) |
-| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Returned a non-zero exit when a roles or projects edit is refused, not success | [#1731](https://github.com/Tencent/teamai-cli/pull/1731) |
-| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | Clarified what `word_count_threshold` actually counts | [#13549](https://github.com/deepset-ai/haystack/pull/13549) |
 
 <details>
-<summary>27 earlier merged pull requests</summary>
+<summary>30 earlier merged pull requests</summary>
 
 | Project | Contribution | PR |
 |---|---|---|
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Documented the non-zero exit returned for an unreadable manifest | [#1734](https://github.com/Tencent/teamai-cli/pull/1734) |
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Returned a non-zero exit when a roles or projects edit is refused, not success | [#1731](https://github.com/Tencent/teamai-cli/pull/1731) |
+| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | Clarified what `word_count_threshold` actually counts | [#13549](https://github.com/deepset-ai/haystack/pull/13549) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Made a failed self-update exit non-zero instead of reporting success | [#1703](https://github.com/Tencent/teamai-cli/pull/1703) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Persisted self-update failures to `debug.log` so they survive the terminal | [#1702](https://github.com/Tencent/teamai-cli/pull/1702) |
 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Throttled intermediate stream frames in WebSocket mode | [#2564](https://github.com/langbot-app/LangBot/pull/2564) |
@@ -127,12 +130,10 @@
 
 | Project | Contribution | PR |
 |---|---|---|
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(agents): judge a delivered agent copy by its spec when deciding to keep it (#2538) | [#2546](https://github.com/Tencent/teamai-cli/pull/2546) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(agents): retire the legacy .md when push converts an edited agent to YAML (#2529) | [#2537](https://github.com/Tencent/teamai-cli/pull/2537) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(push): go back to the default branch when origin rejects a push (#2510) | [#2515](https://github.com/Tencent/teamai-cli/pull/2515) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(remove): leave the member's own agent source alone in a self-mode remove (#2517) | [#2520](https://github.com/Tencent/teamai-cli/pull/2520) |
-| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(rules): remove the rules directory teamai created once its last rule leaves (#2447) | [#2448](https://github.com/Tencent/teamai-cli/pull/2448) |
-| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(init): seed no root for a known agent pull does not deliver to, and say so (#2443) | [#2446](https://github.com/Tencent/teamai-cli/pull/2446) |
-| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(agents): remove an agent the team deleted from the repo on the next pull (#2449) | [#2466](https://github.com/Tencent/teamai-cli/pull/2466) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(remove): refuse an ambiguous skill name, and leave no tombstone when nothing was removed (#2467)Fix/remove skills followup | [#2473](https://github.com/Tencent/teamai-cli/pull/2473) |
 | [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | fix(knowledge): let users rename uploaded documents | [#6838](https://github.com/Tencent/WeKnora/pull/6838) |
 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | fix(app): release only the caller's try_lock lease | [#3919](https://github.com/agentscope-ai/agentscope/pull/3919) |

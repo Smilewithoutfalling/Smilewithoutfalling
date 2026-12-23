@@ -14,7 +14,7 @@
 
 <!-- PROFILE_BADGES:START -->
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+author%3ASmilewithoutfalling+-user%3ASmilewithoutfalling+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-40-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull requests" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3ASmilewithoutfalling+-user%3ASmilewithoutfalling+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/Merged_PRs-41-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull requests" /></a>
   <a href="https://github.com/search?q=is%3Apr+author%3ASmilewithoutfalling+-user%3ASmilewithoutfalling&type=pullrequests"><img src="https://img.shields.io/badge/External_PRs-49-0366d6?style=for-the-badge&logo=github&logoColor=white" alt="External pull requests" /></a>
   <a href="https://github.com/Smilewithoutfalling?tab=followers"><img src="https://img.shields.io/github/followers/Smilewithoutfalling?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
   <a href="https://github.com/Smilewithoutfalling"><img src="https://komarev.com/ghpvc/?username=Smilewithoutfalling&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" /></a>
@@ -71,12 +71,13 @@
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
 ## Open Source Contributions
 
-> Automatically updated daily · 40 merged · 9 in review · 7 repositories
+> Automatically updated daily · 41 merged · 8 in review · 7 repositories
 
 ### Merged Pull Requests
 
 | Project | Contribution | PR |
 |---|---|---|
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(mcp): keep a server the member changed when the team drops it | [#2596](https://github.com/Tencent/teamai-cli/pull/2596) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(agents): remove an agent the team deleted from the repo on the next pull (#2449) | [#2466](https://github.com/Tencent/teamai-cli/pull/2466) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(rules): remove the rules directory teamai created once its last rule leaves (#2447) | [#2448](https://github.com/Tencent/teamai-cli/pull/2448) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(init): seed no root for a known agent pull does not deliver to, and say so (#2443) | [#2446](https://github.com/Tencent/teamai-cli/pull/2446) |
@@ -86,13 +87,13 @@
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Delivered the user's files to the root the app actually launches from | [#1745](https://github.com/Tencent/teamai-cli/pull/1745) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Made `remove` fail loudly instead of silently succeeding when nothing matched | [#1741](https://github.com/Tencent/teamai-cli/pull/1741) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Surfaced a skipped skill in `--update-quality` and matched learnings by topic | [#1739](https://github.com/Tencent/teamai-cli/pull/1739) |
-| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | Documented the pandas row-index assumption behind XLSX row numbering | [#13566](https://github.com/deepset-ai/haystack/pull/13566) |
 
 <details>
-<summary>30 earlier merged pull requests</summary>
+<summary>31 earlier merged pull requests</summary>
 
 | Project | Contribution | PR |
 |---|---|---|
+| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | Documented the pandas row-index assumption behind XLSX row numbering | [#13566](https://github.com/deepset-ai/haystack/pull/13566) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Documented the non-zero exit returned for an unreadable manifest | [#1734](https://github.com/Tencent/teamai-cli/pull/1734) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | Returned a non-zero exit when a roles or projects edit is refused, not success | [#1731](https://github.com/Tencent/teamai-cli/pull/1731) |
 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | Clarified what `word_count_threshold` actually counts | [#13549](https://github.com/deepset-ai/haystack/pull/13549) |
@@ -130,7 +131,6 @@
 
 | Project | Contribution | PR |
 |---|---|---|
-| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(mcp): keep a server the member changed when the team drops it | [#2596](https://github.com/Tencent/teamai-cli/pull/2596) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(agents): remove the agents directory pull made once the team's last agent leaves it (#2571) | [#2575](https://github.com/Tencent/teamai-cli/pull/2575) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(remove): leave the member's own agent source alone in a self-mode remove (#2517) | [#2520](https://github.com/Tencent/teamai-cli/pull/2520) |
 | [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | fix(agents): judge a delivered agent copy by its spec when deciding to keep it (#2538) | [#2546](https://github.com/Tencent/teamai-cli/pull/2546) |
